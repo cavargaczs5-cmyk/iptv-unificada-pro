@@ -1,0 +1,30 @@
+name: Actualizar Lista IPTV Unificada
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 */6 * * *'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Ejecutar script de limpieza y agrupación
+        run: python procesar_lista.py
+
+      - name: Guardar lista_unificada.m3u en el repositorio
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add lista_unificada.m3u
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualización automática de lista M3U" && git push)
