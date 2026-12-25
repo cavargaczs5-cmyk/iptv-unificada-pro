@@ -1654,6 +1654,9 @@ https://stmv3.voxtvhd.com.br/turismotraveltv/turismotraveltv/playlist.m3u8
 #EXTINF:-1 tvg-id="Turno.cl@SD" tvg-logo="https://i.imgur.com/XuSeHBt.png" group-title="Chile",Turno
 https://redirector.dps.live/hls/turno/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TVChile.cl@SD" tvg-logo="https://i.imgur.com/oYFto0V.png" group-title="Chile",TV Chile
+https://streaming.onnethn.com/TV_CHILE/index.m3u8
+
 #EXTINF:-1 tvg-id="TVUCT.cl@SD" tvg-logo="https://i.imgur.com/tpI0WQH.png" group-title="Chile",TV UCT
 https://unlimited1-us.dps.live/uct/uct.smil/playlist.m3u8
 
@@ -4866,6 +4869,9 @@ https://live.cn51hn.com/live/cn51.m3u8
 #EXTINF:-1 tvg-id="Canal7TalangaVision.hn@SD" tvg-logo="https://i.ibb.co/0cqcyz4/Logo-2020-azul-El-lider-de-la-zona.png" group-title="Honduras",Canal 7 Talanga Vision
 https://amixtv.com:8081/talangavision/index.m3u8
 
+#EXTINF:-1 tvg-id="Canal8.hn@SD" tvg-logo="https://i.imgur.com/5wGLpef.png" group-title="Honduras",Canal 8 (Honduras)
+https://streaming.onnethn.com/TNH/index.m3u8
+
 #EXTINF:-1 tvg-id="CCIChannel.hn@SD" tvg-logo="https://i.imgur.com/c6hm03f.png" group-title="Honduras",CCI Channel
 https://livestream.mediacci.com/ccitv/index.m3u8
 
@@ -4889,6 +4895,9 @@ https://s.emisoras.tv:8081/diostevetv/index.m3u8
 
 #EXTINF:-1 tvg-id="DiosTvTalanga.hn@SD" tvg-logo="https://i.ibb.co/mb8F7R1/Db52f621d30793337de1cdcfc4f02be1.png" group-title="Honduras",Dios Tv Talanga
 https://tv.webmedialive.com/unciontv/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DTV.hn@SD" tvg-logo="https://i.imgur.com/UpsLEAV.png" group-title="Honduras",DTV (Honduras)
+https://streaming.onnethn.com/DTV/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5fPsYTz.png" group-title="Honduras",EDN TV
 https://60417ddeaf0d9.streamlock.net/edntv/videoedntv/playlist.m3u8
