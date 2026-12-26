@@ -200,10 +200,10 @@ https://tv.miasonovision.ec/sonovision/index.m3u8
 http://186.33.57.100:8000/play/a2bd/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e6/Logoteleamazonas.png" group-title="Ecuador",Teleamazonas
-http://157.100.248.242:8080/TeleamazonasHD/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e6/Logoteleamazonas.png" group-title="Ecuador",Teleamazonas HD (Opc.2)
 http://45.224.97.181:9999/Teleamazonas/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e6/Logoteleamazonas.png" group-title="Ecuador",Teleamazonas SD (Opc.2)
+http://45.226.205.121:48000/play/a00w/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e6/Logoteleamazonas.png" group-title="Ecuador",Teleamazonas SD (Opc.3)
 http://177.53.152.117:8000/play/a01k/index.m3u8
@@ -527,11 +527,17 @@ https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/NFnjJqht/5-2.png" group-title="Argentina",Chamame TV (Argentina)
 https://stmv1.voxtvhd.com.br/chamametv/chamametv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CineAr.ar@SD" tvg-logo="https://i.imgur.com/Iozv4tT.png" group-title="Argentina",Cine.Ar
+http://200.50.155.180:8010/play/a0h12/index.m3u8
+
 #EXTINF:-1 tvg-id="CineAr.ar" tvg-logo="https://i.imgur.com/Iozv4tT.png" group-title="Argentina",CineAR
 http://181.232.188.21:8282/play/a05i/index.m3u8
 
 #EXTINF:-1 tvg-id="CiudadMagazine.ar" tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="Argentina",Ciudad Magazine HD (Buenos Aires)
-http://200.50.155.180:8010/play/a0h26/index.m3u8
+http://200.219.40.1:8000/play/a02h/index.m3u8
+
+#EXTINF:-1 tvg-id="CiudadMagazine.ar" tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="Argentina",Ciudad Magazine SD (Buenos Aires)
+http://190.7.19.206:8098/play/a0mc/index.m3u8
 
 #EXTINF:-1 tvg-id="CiudadMagica.ar@SD" tvg-logo="https://i.imgur.com/HJkSz2U.png" group-title="Argentina",Ciudad Magica
 https://lbgo.bozztv.com/ssh101/ssh101/verycoolfgr/playlist.m3u8
@@ -1282,6 +1288,9 @@ https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8
 #EXTINF:-1 tvg-id="DCHTV.cl@SD" tvg-logo="https://i.imgur.com/65Xk6oI.png" group-title="Chile",DCH TV
 https://v2.tustreaming.cl/dchtv/index.m3u8
 
+#EXTINF:-1 tvg-id="DecimaTV.cl@SD" tvg-logo="https://i.imgur.com/eu8hDDc.png" group-title="Chile",Decima TV
+https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/GRpxoPf.png" group-title="Chile",Deportes13 (Chile)
 https://origin.dpsgo.com/ssai/event/uFiYkh4CQPCPgbs7WPKhXw/master.m3u8
 
@@ -1289,7 +1298,7 @@ https://origin.dpsgo.com/ssai/event/uFiYkh4CQPCPgbs7WPKhXw/master.m3u8
 https://live20.bozztv.com/giatvplayout7/giatv-208729/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/eu8hDDc.png" group-title="Chile",Décima TV Chiloé HD (Ancud - Los Lagos)
-https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8
+https://redirector.dps.live/hls/decimatv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RXRKPvs.png" group-title="Chile",EGM Channel HD (Rancagua)
 https://vdochile.com:3922/live/egm20live.m3u8
@@ -1855,7 +1864,7 @@ https://streaming.telenetdigital.net.co:8086/canal3tv/stream.m3u8
 #EXTINF:-1 tvg-id="CanalWomtv.co@SD" tvg-logo="https://i.imgur.com/Nr4muMP.jpeg" group-title="Colombia",Canal Womtv
 https://live.amelbatv.co:81/womtvlive/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RuQDwTt.jpeg" group-title="Colombia",Canica TV SD (Cundinamarca)
+#EXTINF:-1 tvg-id="CanicaTV.co@SD" tvg-logo="https://i.imgur.com/RuQDwTt.jpeg" group-title="Colombia",Canica TV
 https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Fww94l9.png" group-title="Colombia",Caracol2
@@ -2457,7 +2466,7 @@ https://vdo.tecnoservix.stream:3007/live/canal15zamoranolive.m3u8
 http://186.33.57.100:8000/play/a1xe/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal2.sv" tvg-logo="https://i.ibb.co/ccx6tKDg/Canal-2-El-Salvador-2005.png" group-title="El Salvador",Canal 2 TCS
-http://45.5.116.228:8000/play/a04d/index.m3u8
+http://38.95.86.24:61400/play/a03g/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mdfiWG9.png" group-title="El Salvador",Canal 3 Impresionante
 https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8
@@ -7881,8 +7890,14 @@ http://190.61.42.218:9000/play/a01s/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qRkxSrkG/768px-DAZN-La-Liga-logo-svg.png" group-title="DirecTV / Movistar",DAZN
 http://200.50.155.180:8010/play/DAZN/index.m3u8
 
-#EXTINF:-1 tvg-id="DAZNF1.uk@Spain" tvg-logo="https://i.imgur.com/yFCr5XX.png" group-title="DirecTV / Movistar",DAZN F1
-http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2Z2EmZF.png" group-title="DirecTV / Movistar",DAZN 1
+http://179.0.104.255:8010/play/a04x/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2rXsq2m.png" group-title="DirecTV / Movistar",DAZN 3
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yFCr5XX.png" group-title="DirecTV / Movistar",DAZN F1
+http://166.1.69.254:8000/play/a0p3/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qRkxSrkG/768px-DAZN-La-Liga-logo-svg.png" group-title="DirecTV / Movistar",DAZN La Liga
 http://200.115.120.1:8000/play/ca081/index.m3u8
@@ -10014,6 +10029,9 @@ https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/P8cyFHqycwASTh4ByvxO3Bn4oEC6ZsDiooBkjTY_rj_sVLIABGTrgaB3wdqqfdGH0doUnzq1rw=s48-c-k-c0x00ffffff-no-rj" group-title="Cine y Películas",ACCIÓN SIN PARAR
 https://www.youtube.com/watch?v=oR3zVZsUR5g
 
+#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/COUgarehzfPmURVGLt9rGrILOBBD-bEWfkrdN4Md22C8NsuqWTZw3I9Ig2V9rCoPTMa33co58w=s88-c-k-c0x00ffffff-no-rj" group-title="Cine y Películas",Adrenalina Pura TV Latam
+https://www.youtube.com/watch?v=Jq79-2OFAAw
+
 #EXTINF:-1 tvg-logo="https://micanal.ovh/profilePics/142-6819ed2226a9f.png" group-title="Cine y Películas",AllyTV
 https://micanal.ovh/livestreams/142.RZYR3NWFIHKH.m3u8
 
@@ -10165,6 +10183,9 @@ https://canaletaplus.com:3922/hybrid/play.m3u8
 #EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767644988528/aceceab14c39_480_270.png" group-title="Cine y Películas",Creo Latino
 https://live-evg5.tv360.bitel.com.pe/bitel/CreoLatinoSRT/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/qXEYqtSW-UsCpwcuWx4E7feszHqy-TzKqJuurkHrr4JWHW9IB59Mx-yk38em3_8voE_ALooW=s88-c-k-c0x00ffffff-no-rj" group-title="Cine y Películas",Crimen e Investigación - Documentales en Español
+https://www.youtube.com/watch?v=lgbpNlZtWSU
+
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/46/1/vivo-tv-logo-png_seeklogo-463353.png" group-title="Cine y Películas",Del Este TV
 https://183.giatvcdn.com/giatv/giatv-DELESTEENVIVO/DELESTEENVIVO/playlist.m3u8
 
@@ -10206,9 +10227,6 @@ https://live-evg10.tv360.bitel.com.pe/bitel/epatv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/WvksP6FB/Fabian-Vision.png" group-title="Cine y Películas",Fabian Vision
 https://183.giatvcdn.com/ssh101/ssh101/fabiantv182/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/05/26/23/177981261781/1666ae69c89b_480_270.png" group-title="Cine y Películas",Fillka TV
-https://live-evg5.tv360.bitel.com.pe/bitel/fillka/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_FAMILY.png" group-title="Cine y Películas",FMH Family
 http://201.186.41.99:8001/play/a06h/index.m3u8
@@ -10344,9 +10362,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=13172
 #EXTINF:-1 tvg-logo="https://i.imgur.com/z9JkxcM.png" group-title="Cine y Películas",Nitida TV
 https://vs20.live.opencaster.com/bznudxxdtppv/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png" group-title="Cine y Películas",Nitro
-http://205.235.6.29:8000/play/a0xw/index.m3u8?hls
-
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png" group-title="Cine y Películas",Nitro Latino
 http://38.210.105.10:8000/play/a09k/index.m3u8
 
@@ -10382,9 +10397,6 @@ https://183.giatvcdn.com/giatv/giatv-quilpueo196208/quilpueo196208/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6f8EYC2.jpeg" group-title="Cine y Películas",Quántica TV (Argentina - San Vicente - Buenos Aires)
 https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8
-
-#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/ODauO6TPpTKOikXyecCjlHX6WYLw__9-BG2o-kFW1xV1pIc2CUI9d7vG2zvs3t-GDmPIC82lLsI=s88-c-k-c0x00ffffff-no-rj" group-title="Cine y Películas",Rastro TV
-https://www.youtube.com/watch?v=5m_jgcS79UQ
 
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/465_Retro_Plus_TV_Senal_3.png" group-title="Cine y Películas",Retro Plus TV 3
 https://srt01.logicahost.com.br/senal3/index.m3u8?ChileTv
